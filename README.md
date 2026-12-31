@@ -9,7 +9,7 @@ Electrical Engineering student at **Utah Valley University**. I build hardware p
 <td width="50%" valign="top">
 <a href="https://github.com/TimothyHadfield/polar-cnc-plotter"><img src="https://raw.githubusercontent.com/TimothyHadfield/polar-cnc-plotter/main/docs/photos/full-machine.jpg" alt="Polar CNC Plotter"></a>
 <b><a href="https://github.com/TimothyHadfield/polar-cnc-plotter">Polar CNC Plotter</a></b> · <a href="https://timothyhadfield.github.io/polar-cnc-plotter/">plotter app</a><br>
-A pen plotter that spins the paper under the pen: Arduino + GRBL, 3 stepper axes, a salvaged DVD-drive stepper and custom 3D prints. Plus my own plotter app: drop in any picture, preview exactly what the pen will draw, and download polar G-code.
+A pen plotter that spins the paper under the pen: Arduino + GRBL, 3 stepper axes, a salvaged DVD-drive stepper and custom 3D prints. Plus my own plotter app: start from a picture, text, a pattern or your own drawing, preview exactly what the pen will draw, then plot straight from the browser or download the polar G-code.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/TimothyHadfield/breadboard-circuits"><img src="https://raw.githubusercontent.com/TimothyHadfield/4-bit-adder-subtractor/main/docs/photos/hero.jpg" alt="Breadboard Circuits: 4-Bit Adder / Subtractor"></a>
@@ -41,9 +41,9 @@ Companion site for an ESPN league: draft assistant, trade finder, season simulat
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/TimothyHadfield/TimothyHadfield.github.io"><img src="https://raw.githubusercontent.com/TimothyHadfield/TimothyHadfield.github.io/main/docs/screenshots/games/ticket-to-ride.jpg" alt="Board and card games: Ticket to Ride"></a>
-<b><a href="https://github.com/TimothyHadfield/TimothyHadfield.github.io">31 board & card games</a></b> · <a href="https://timothyhadfield.github.io/">game hub</a><br>
-Ticket to Ride, Risk, Pandemic, Catan, Secret Hitler, Cribbage and 25 more, each its own web app. Play against computers or with friends online, with live odds and hints. Click the picture for the full list.
+<a href="https://timothyhadfield.github.io/"><img src="https://raw.githubusercontent.com/TimothyHadfield/TimothyHadfield.github.io/main/docs/screenshots/games/ticket-to-ride.jpg" alt="Board and card games: Ticket to Ride"></a>
+<b><a href="https://timothyhadfield.github.io/">46 board & card games</a></b> · <a href="https://github.com/TimothyHadfield/TimothyHadfield.github.io">code</a><br>
+Ticket to Ride, Risk, Pandemic, Catan, Secret Hitler, Cribbage and 40 more, each its own web app. Play against computers or with friends online, with live odds and hints. Click the picture to open the menu and pick a game.
 </td>
 <td width="50%" valign="top"></td>
 </tr>
@@ -56,7 +56,7 @@ Ticket to Ride, Risk, Pandemic, Catan, Secret Hitler, Cribbage and 25 more, each
 <td width="50%" valign="top">
 <a href="https://timothyhadfield.github.io/Estimator_Quiz/Estimator_Quiz/"><img src="https://raw.githubusercontent.com/TimothyHadfield/Estimator_Quiz/main/docs/screenshots/desktop.png" alt="Estimator Quiz"></a>
 <b><a href="https://timothyhadfield.github.io/Estimator_Quiz/Estimator_Quiz/">Estimator Quiz</a></b> · <a href="https://github.com/TimothyHadfield/Estimator_Quiz">code</a><br>
-Guess numbers you can't know exactly and score up to 1,000 points for how close you get, across 2,500 questions.
+Guess numbers you can't know exactly and score up to 1,000 points for how close you get, across more than 1,300 questions, plus a new daily quiz.
 </td>
 <td width="50%" valign="top">
 <a href="https://timothyhadfield.github.io/smart-advisor/"><img src="https://raw.githubusercontent.com/TimothyHadfield/smart-advisor/main/docs/screenshots/desktop-flowchart-dark.png" alt="Smart Advisor"></a>
@@ -81,7 +81,7 @@ A betting app with no real money: live Kalshi odds, a virtual $1,000, parlays an
 <td width="25%" valign="top">
 <a href="https://timothyhadfield.github.io/mind-lab/"><img src="https://raw.githubusercontent.com/TimothyHadfield/mind-lab/main/docs/screenshots/mind-reader.png" alt="Mind Lab"></a>
 <b><a href="https://timothyhadfield.github.io/mind-lab/">Mind Lab</a></b><br>
-Games where an AI learns your habits and predicts your next move.
+Nine games where an AI learns your habits and predicts your next move.
 </td>
 <td width="25%" valign="top">
 <a href="https://timothyhadfield.github.io/predictions-vs-reality/"><img src="https://raw.githubusercontent.com/TimothyHadfield/predictions-vs-reality/main/docs/screenshots/hall-of-fame.png" alt="Predictions vs Reality"></a>
@@ -116,11 +116,11 @@ Relativity and rocket-equation graphs.
 Lay out the furniture in a room.
 </td>
 <td width="25%" valign="top">
-<a href="https://timothyhadfield.github.io/craft-horse/"><img src="https://raw.githubusercontent.com/TimothyHadfield/craft-horse/main/docs/screenshots/desktop.png" alt="Craft Horse"></a>
-<b><a href="https://timothyhadfield.github.io/craft-horse/">Craft Horse</a></b><br>
-Horse breeding calculator.
+<a href="https://timothyhadfield.github.io/optimal-minecraft/"><img src="https://raw.githubusercontent.com/TimothyHadfield/optimal-minecraft/main/docs/screenshots/desktop.png" alt="Optimal Minecraft"></a>
+<b><a href="https://timothyhadfield.github.io/optimal-minecraft/">Optimal Minecraft</a></b><br>
+The best Minecraft farms and tricks, plus a horse breeding calculator.
 </td>
 </tr>
 </table>
 
-**More:** [Space Travel](https://timothyhadfield.github.io/space-travel/) · [World Cup Bracket](https://timothyhadfield.github.io/world-cup-bracket/) · [Geoguesser](https://timothyhadfield.github.io/map-memorization/) · [BANK Pro AI](https://github.com/TimothyHadfield/bank-pro-ai) · [March Madness](https://timothyhadfield.github.io/march-madness/) · [Who Should I Cheer For?](https://timothyhadfield.github.io/world-cup-preference/) · [Timeline](https://timothyhadfield.github.io/timeline/) · [Word Speed Trainer](https://timothyhadfield.github.io/word-speed-trainer/) · [Bouncy Ball](https://timothyhadfield.github.io/bouncy-ball/) · [Gravity Orb Simulator](https://timothyhadfield.github.io/gravitational-orb-simulator/) · [Quote Generator](https://timothyhadfield.github.io/inspirational-quote-generator/)
+**More:** [The Perfect Human](https://timothyhadfield.github.io/perfect-human/) · [Survivor Statistics](https://timothyhadfield.github.io/survivor-statistics/) · [New Year Predictions](https://timothyhadfield.github.io/new-year-predictions/) · [Space Travel](https://timothyhadfield.github.io/space-travel/) · [World Cup Bracket](https://timothyhadfield.github.io/world-cup-bracket/) · [Geoguesser](https://timothyhadfield.github.io/map-memorization/) · [BANK Pro AI](https://github.com/TimothyHadfield/bank-pro-ai) · [March Madness](https://timothyhadfield.github.io/march-madness/) · [Who Should I Cheer For?](https://timothyhadfield.github.io/world-cup-preference/) · [Timeline](https://timothyhadfield.github.io/timeline/) · [Word Speed Trainer](https://timothyhadfield.github.io/word-speed-trainer/) · [Bouncy Ball](https://timothyhadfield.github.io/bouncy-ball/) · [Gravity Orb Simulator](https://timothyhadfield.github.io/gravitational-orb-simulator/) · [Quote Generator](https://timothyhadfield.github.io/inspirational-quote-generator/)
